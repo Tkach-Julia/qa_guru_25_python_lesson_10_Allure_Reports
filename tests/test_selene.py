@@ -8,6 +8,6 @@ def test_github():
     s(".header-search-button").click()
     s(".FormControl-input").send_keys("eroshenkoam/allure-example")
     s(".FormControl-input").submit()
-    s(by.link_text("eroshenkoam/allure-example")).click()
-    s("#issues-tab").click() #тест упадет, тк таб Issues выключен и не отображается на юай
+    s(by.link_text("eroshenkoam/allure-playwright-example")).click()
+    s("#issues-tab").click()
     s("[href='/eroshenkoam/allure-example/issues/76']").should(be.visible)
